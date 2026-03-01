@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: Spring-Boot-Security
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/your_db
+    username: your_username
+    password: your_pass
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
